@@ -1,0 +1,6 @@
+{
+  "name": "PCP PDF Renamer",
+  "description": "Ferramenta automática para renomeação de PDFs seguindo o padrão PCP Engenharia V27.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
